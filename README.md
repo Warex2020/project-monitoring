@@ -123,8 +123,21 @@ Verschiedene Einstellungen können in der `config/config.json` angepasst werden,
 ## Technologien
 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+), jQuery
-- **Backend**: Node.js, WebSocket (ws)
+- **Backend (Linux/Container)**: Node.js, WebSocket (ws)
+- **Backend (Windows IIS)**: PHP 8.x, SimpleSAMLphp (ADFS SAML 2.0), Polling-API
 - **Datenspeicherung**: JSON-Dateien
+
+## Deployment-Varianten
+
+| Plattform              | Backend             | Auth                | Live-Updates       |
+| ---------------------- | ------------------- | ------------------- | ------------------ |
+| Docker / Linux         | Node.js (server/)   | lokal / LDAP        | WebSocket          |
+| Windows Server / IIS   | PHP (api/)          | ADFS via SAML 2.0   | REST + Long-Poll   |
+
+Die Windows-Variante ist vollstaendig in `api/`, `web.config`,
+`config/saml.example.php` und der Doku unter `docs/IIS-SETUP.md` und
+`docs/ADFS-CONFIGURATION.md` beschrieben. Der Node-Pfad bleibt unveraendert,
+sodass beide Plattformen parallel weiterentwickelbar sind.
 
 ## Lizenz
 

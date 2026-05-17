@@ -57,3 +57,10 @@ out/
 # Backup-Dateien
 *.bak
 *~
+
+# PHP / IIS Port
+data/events.log
+data/events.state.json
+data/*.log
+config/saml.php
+config/*.backup-*

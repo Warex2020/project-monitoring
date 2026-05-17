@@ -5,7 +5,7 @@
     "localhost",
     "192.168.1.0/24",
     "10.0.0.0/8",
-    "172.0.0.0/8"  
+    "172.0.0.0/8"
   ],
   "server": {
     "port": 3420,
@@ -16,21 +16,11 @@
     "subtitle": "Dashboard für IT-Abteilung"
   },
   "security": {
-    "mode": "private", 
+    "mode": "private",
     "requireLoginForChanges": true,
-    "users": [
-      {
-        "username": "admin",
-        "password": "5f4dcc3b5aa765d61d8327deb882cf99",
-        "role": "admin"
-      },
-      {
-        "username": "user",
-        "password": "5f4dcc3b5aa765d61d8327deb882cf99",
-        "role": "user"
-      }
-    ],
-    "sessionSecret": "955afcc05c29a28571c874206a3a37da2685989db2d47978030ab0a586b3e6f7"
+    "authProvider": "adfs-saml2",
+    "allowedOrigins": [],
+    "sessionSecret": "replace_with_a_long_random_value"
   },
   "projectSettings": {
     "defaultDeadlineDays": 30,
@@ -43,7 +33,7 @@
     ]
   },
   "uiSettings": {
-    "refreshInterval": 10000,
+    "refreshInterval": 5000,
     "theme": "dark",
     "dateFormat": "dd.MM.yyyy",
     "timeFormat": "HH:mm:ss",
